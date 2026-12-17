@@ -1,0 +1,102 @@
+{
+  "name": "SupplyChain Teal",
+  "dataColors": [
+    "#14B8A6",
+    "#3B82F6",
+    "#F97316",
+    "#EF4444",
+    "#8B5CF6",
+    "#0B1630",
+    "#7DD3FC",
+    "#64748B"
+  ],
+  "background": "#FFFFFF",
+  "backgroundLight": "#F4F5F7",
+  "backgroundNeutral": "#E1E3E8",
+  "foreground": "#1B1F24",
+  "foregroundNeutralSecondary": "#6B7280",
+  "tableAccent": "#14B8A6",
+  "good": "#12B981",
+  "neutral": "#F0A93B",
+  "bad": "#EF4444",
+  "maximum": "#1B1F24",
+  "center": "#14B8A6",
+  "minimum": "#F4F5F7",
+  "textClasses": {
+    "callout": {
+      "fontSize": 24,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#1B1F24"
+    },
+    "title": {
+      "fontSize": 12,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#1B1F24"
+    },
+    "header": {
+      "fontSize": 10,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#1B1F24"
+    },
+    "label": {
+      "fontSize": 9,
+      "fontFace": "Segoe UI",
+      "color": "#6B7280"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#E1E3E8"
+              }
+            },
+            "radius": 8
+          }
+        ],
+        "visualHeader": [
+          {
+            "show": false
+          }
+        ],
+        "title": [
+          {
+            "fontSize": 12,
+            "fontColor": {
+              "solid": {
+                "color": "#1B1F24"
+              }
+            },
+            "alignment": "left",
+            "fontFamily": "Segoe UI Semibold"
+          }
+        ],
+        "labels": [
+          {
+            "fontSize": 9,
+            "fontColor": {
+              "solid": {
+                "color": "#6B7280"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}
