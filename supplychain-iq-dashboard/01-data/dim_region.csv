@@ -1,0 +1,24 @@
+Market,Region,RegionKey
+Africa,Central Africa,1
+Africa,East Africa,2
+Africa,North Africa,3
+Africa,Southern Africa,4
+Africa,West Africa,5
+Europe,Eastern Europe,6
+Europe,Northern Europe,7
+Europe,Southern Europe,8
+Europe,Western Europe,9
+LATAM,Caribbean,10
+LATAM,Central America,11
+LATAM,South America,12
+Pacific Asia,Central Asia,13
+Pacific Asia,Eastern Asia,14
+Pacific Asia,Oceania,15
+Pacific Asia,South Asia,16
+Pacific Asia,Southeast Asia,17
+Pacific Asia,West Asia,18
+USCA,Canada,19
+USCA,East of USA,20
+USCA,South of  USA ,21
+USCA,US Center ,22
+USCA,West of USA ,23

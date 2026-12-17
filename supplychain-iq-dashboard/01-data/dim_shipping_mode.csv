@@ -1,0 +1,5 @@
+Shipping Mode,ShipModeKey,SpeedRank,ScheduledDays
+Same Day,1,1,0
+First Class,2,2,1
+Second Class,3,3,2
+Standard Class,4,4,4
