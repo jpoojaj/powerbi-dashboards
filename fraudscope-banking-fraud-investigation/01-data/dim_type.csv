@@ -1,0 +1,6 @@
+Type,HasFraud,SortOrder
+CASH_IN,0,1
+CASH_OUT,1,2
+DEBIT,0,3
+PAYMENT,0,4
+TRANSFER,1,5
